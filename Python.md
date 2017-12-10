@@ -12,8 +12,9 @@
 
 #### 单双引号混用的场景
 - 使用''''''， 规避转义符号带来的代码不可读性。
-> ''' any string with 'single quote' or "double quote" and end. '''
-
+```python
+''' any string with 'single quote' or "double quote" and end. '''
+```
 #### python多返回值
 - python函数返回多个返回值的时候，实际上返回的是一个元组。
 - 多个变量可以同时接收一个tuple，按照位置被赋值。 如果变量个数和元组个数不同，会抛出ValueError异常
@@ -38,3 +39,4 @@ foo(1,2,3,4,a=1, b=2, c=3)
 #foo('1',  2, 3, a=1, b=2, c=3, 4)
 #args参数必须在kwargs参数之前，否则编译器会报错
 #SyntaxError: non-keyword arg after keyword arg
+```
