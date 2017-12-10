@@ -5,7 +5,8 @@ Welcome to the homepage wiki!
   + <a href="https://github.com/CcChangJF/homepage/wiki/Markdown-learning-Notes" target="_blank" >Markdown</a>
 
 - Programming Language
-  + python
+  + <a href="https://github.com/CcChangJF/homepage/wiki/Markdown-learning-Notes" target="_blank" >Python</a>
+
 
 - Cloud 
   + cinder
