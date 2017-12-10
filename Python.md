@@ -37,8 +37,7 @@ foo(1,2,3,4,a=1, b=2, c=3)
 #args:  (1, 2, 3, 4)
 #kwargs:  {'a': 1, 'c': 3, 'b': 2}
 #foo('1',  2, 3, a=1, b=2, c=3, 4)
-#args参数必须在kwargs参数之前，否则编译器会报错
-#SyntaxError: non-keyword arg after keyword arg
+#args参数必须在kwargs参数之前，否则编译器会报错[SyntaxError: non-keyword arg after keyword arg]
 ```
 #### 参数定义的顺序
 - 必选参数、默认参数、可变参数和关键字参数。
