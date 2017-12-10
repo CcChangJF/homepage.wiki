@@ -40,3 +40,6 @@ foo(1,2,3,4,a=1, b=2, c=3)
 #args参数必须在kwargs参数之前，否则编译器会报错
 #SyntaxError: non-keyword arg after keyword arg
 ```
+#### 参数定义的顺序
+- 必选参数、默认参数、可变参数和关键字参数。
+- 注意：默认参数必须为不可变对象，如果是可变，会被记录而影响后续操作
