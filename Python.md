@@ -42,3 +42,19 @@ foo(1,2,3,4,a=1, b=2, c=3)
 #### 参数定义的顺序
 - 必选参数、默认参数、可变参数和关键字参数。
 - 注意：默认参数必须为不可变对象，如果是可变，会被记录而影响后续操作
+
+#### 返回函数
+- example
+```python
+def sum_fun(*args):
+    def in_func():
+        sum = 0
+        for i in args:
+            sum = sum + i
+        return sum
+    return in_func
+
+call_fun = sum_fun(1,2,3,4,5)
+print call_fun  #<function in_func at 0x024B6AB0>
+print call_fun()  #15
+```
