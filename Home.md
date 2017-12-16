@@ -16,3 +16,5 @@ Welcome to the homepage wiki!
 - PyCharm keys
   + ctrl + alt + right -> Navigate forward
   + ctrl + alt + left -> Navigate back
+  + ctrl + b / ctrl + ckick  -> Go to declaration
+  + alt + up / down   -> Go to previous/next method
