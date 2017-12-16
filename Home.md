@@ -12,3 +12,7 @@ Welcome to the homepage wiki!
 
 - Machine Learning
   + To be started...
+
+- PyCharm keys
+  + ctrl + alt + right -> Navigate forward
+  + ctrl + alt + left -> Navigate back
