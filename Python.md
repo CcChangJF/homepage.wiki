@@ -12,6 +12,7 @@
 
 #### 单双引号混用的场景
 - 使用''''''， 规避转义符号带来的代码不可读性。
+- 使用r'string' 自动转义字符串中的特殊字符
 ```python
 ''' any string with 'single quote' or "double quote" and end. '''
 ```
