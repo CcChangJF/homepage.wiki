@@ -6,6 +6,8 @@ Welcome to the homepage wiki!
 
 - Programming Language
   + <a href="https://github.com/CcChangJF/homepage/wiki/Python" target="_blank" >Python</a>
+    - <a href="https://github.com/CcChangJF/homepage/wiki/Variable-parameters" target="_blank" >args and kwargs</a>
+
 
 - Openstack 
   + Cinder
