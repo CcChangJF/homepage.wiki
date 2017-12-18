@@ -20,3 +20,4 @@ Welcome to the homepage wiki!
   + ctrl + alt + left -> Navigate back
   + ctrl + b / ctrl + ckick  -> Go to declaration
   + alt + up / down   -> Go to previous/next method
+  + doc: https://resources.jetbrains.com/storage/products/pycharm/docs/PyCharm_ReferenceCard.pdf
