@@ -20,26 +20,6 @@
 - python函数返回多个返回值的时候，实际上返回的是一个元组。
 - 多个变量可以同时接收一个tuple，按照位置被赋值。 如果变量个数和元组个数不同，会抛出ValueError异常
 
-#### *args 和 **kwargs的区别
-- 两者均为可变参数
-- args代表任意多个无名参数，是一个元组
-- kwargs表示关键字参数，是一个字典
-```python
-def foo(*args, **kwargs):
-    print args
-    print kwargs
-foo(1,2,3,4)    
-#args:  (1, 2, 3, 4)
-#kwargs:  {}
-foo(a=1, b=2, c=3)
-#args:  ()
-#kwargs:  {'a': 1, 'c': 3, 'b': 2}
-foo(1,2,3,4,a=1, b=2, c=3)
-#args:  (1, 2, 3, 4)
-#kwargs:  {'a': 1, 'c': 3, 'b': 2}
-#foo('1',  2, 3, a=1, b=2, c=3, 4)
-#args参数必须在kwargs参数之前，否则编译器会报错[SyntaxError: non-keyword arg after keyword arg]
-```
 #### 参数定义的顺序
 - 必选参数、默认参数、可变参数和关键字参数。
 - 注意：默认参数必须为不可变对象，如果是可变，会被记录而影响后续操作
