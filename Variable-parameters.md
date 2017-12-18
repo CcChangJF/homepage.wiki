@@ -26,7 +26,7 @@ foo(1,2,3,4,a=1, b=2, c=3)
 ```
 
 #### The use of the args and kwargs
-- when you have a list/tuple/dictionary, you want to pass to a function
+- When you have a list/tuple/dictionary, you want to pass to a function
 
 #### Example
 ```python
