@@ -24,3 +24,20 @@ foo(1,2,3,4,a=1, b=2, c=3)
 #foo('1',  2, 3, a=1, b=2, c=3, 4)
 #args参数必须在kwargs参数之前，否则编译器会报错[SyntaxError: non-keyword arg after keyword arg]
 ```
+
+#### The use of the args and kwargs
+- when you have a list/tuple/dictionary, you want to pass to a function
+
+#### Example
+```python
+def print_arg(*args, **kwargs):
+    print args
+    print kwargs
+
+list1 = [1,2,3,4]
+dic1 = {'a': 1, 'b': 2}
+
+#print_arg(list1)
+#Error: 
+
+```
