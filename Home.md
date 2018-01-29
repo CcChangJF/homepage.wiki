@@ -21,3 +21,14 @@ Welcome to the homepage wiki!
   + ctrl + b / ctrl + ckick  -> Go to declaration
   + alt + up / down   -> Go to previous/next method
   + doc: https://resources.jetbrains.com/storage/products/pycharm/docs/PyCharm_ReferenceCard.pdf
+
+- Generate SHA file.
+  + 生成文件的MD5、SHA、SHA256
+    + Linux系统生成MD5、SHA、SHA256
+       - md5sum file1.zip  >> MD5.txt
+       - sha1sum file1.zip >> SHA1.txt
+       - sha256sum file1.zip >> SHA256.txt
+    + windows系统生成MD5、SHA、SHA256
+       - certutil -hashfile file1.zip MD5 >> MD5.txt
+       - certutil -hashfile file1.zip SHA1 >>SHA1.txt
+       - certutil -hashfile file1.zip SHA256 >> SHA256.txt
