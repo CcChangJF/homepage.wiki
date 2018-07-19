@@ -1,4 +1,12 @@
-Infinity
+Infinity  
+ManicTime Tracker  
+截图工具  
+HyperSnap-DX   
+sublime  
+pycharm  
+xshell  
+
+
 
 python：  
 爬虫：  
