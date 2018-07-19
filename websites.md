@@ -55,8 +55,9 @@ https://bbs.qyer.com/thread-2710109-1.html
 https://bbs.qyer.com/thread-1341523-1.html  
 
 
-openstack:
-http://qeelee.farbox.com/archive
-https://blog.csdn.net/ddl007/article/details/8670364
-http://www.maxwellxxx.com/openstackWsgi
-mq: http://www.cnblogs.com/frankyou/p/5283539.html
+openstack:  
+http://qeelee.farbox.com/archive  
+https://blog.csdn.net/ddl007/article/details/8670364  
+http://www.maxwellxxx.com/openstackWsgi  
+mq:   
+http://www.cnblogs.com/frankyou/p/5283539.html
