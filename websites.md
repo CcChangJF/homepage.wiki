@@ -5,6 +5,7 @@ HyperSnap-DX
 sublime  
 pycharm  
 xshell  
+Dbeaver
 
 
 
